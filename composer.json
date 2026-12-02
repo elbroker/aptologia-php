@@ -1,0 +1,32 @@
+{
+  "name": "aptologia/datos",
+  "description": "Catálogo de datasets abiertos de vivienda en Colombia (Aptología, CC BY 4.0), con la URL canónica de cada uno en aptologia.com.",
+  "type": "library",
+  "license": "CC-BY-4.0",
+  "homepage": "https://www.aptologia.com/datos",
+  "keywords": [
+    "opendata",
+    "colombia",
+    "housing",
+    "aptologia"
+  ],
+  "authors": [
+    {
+      "name": "Aptología",
+      "email": "mauro@aptologia.com",
+      "homepage": "https://www.aptologia.com"
+    }
+  ],
+  "support": {
+    "email": "mauro@aptologia.com",
+    "docs": "https://www.aptologia.com/datos/metodologia"
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Aptologia\\Datos\\": "src/"
+    }
+  }
+}
